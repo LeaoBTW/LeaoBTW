@@ -17,10 +17,11 @@ Junior software developer from Juiz de Fora, Brazil (UTC−3). I build internal 
 | [Leão Finanças](https://github.com/LeaoBTW/leao-financas) | Android personal finance app that pulls accounts, cards and transactions from Brazil's Open Finance via Pluggy. Row-level security, encrypted cache, OTA updates. | React Native, Expo, Supabase (PostgreSQL, Edge Functions), TanStack Query |
 | [NutriFit](https://github.com/JoaoPedro0411/Nutrifit_JP_GL) | Nutrition and training tracker with auth and roles (pair project). | Java 17, Spring Boot, Spring Security, JPA, Thymeleaf, MySQL |
 | [Pacotes de Viagens](https://github.com/LeaoBTW/Pacotes-de-Viagens) | Travel package app with a REST API deployed on AWS (team project). | React Native, Node.js, Express, SQLite, AWS EC2 |
+| [Calculator Plus](https://github.com/LeaoBTW/Calculator-Plus) | Software-quality project around a Spring Boot app: requirements inspection, test plan, JUnit and Selenium tests, and a GitLab CI/CD pipeline deploying to staging and production on AWS EC2 (I built the pipeline). | Java, Spring Boot, JUnit, Selenium, GitLab CI, AWS EC2 |
 
 #### Tech
 
-`TypeScript` `JavaScript` `Python` `Java` `C#` `SQL` · `React` `React Native` `Expo` `Next.js` `Tailwind` · `Supabase` `PostgreSQL` `MySQL` `Prisma` · `pandas` `Looker Studio` · `Git` `Docker` `GitHub Actions`
+`TypeScript` `JavaScript` `Python` `Java` `C#` `SQL` · `React` `React Native` `Expo` `Next.js` `Tailwind` · `Supabase` `PostgreSQL` `MySQL` `Prisma` · `Spring Boot` · `pandas` `Looker Studio` · `Git` `Docker` `GitHub Actions` `GitLab CI` `AWS EC2` · `JUnit` `Selenium`
 
 #### Contact
 
